@@ -1,4 +1,3 @@
-# CONFIGURACION DE PRUEBAS - NO SUSTITUIR wrangler.toml DE PRODUCCION
 name = "ct-campeador-api-score-test"
 main = "src/index.js"
 compatibility_date = "2026-10-11"
@@ -19,5 +18,3 @@ class_name = "BookingCoordinator"
 type = "durable-object"
 storage = "sqlite"
 
-# NO hay PUSH_SERVICE: este Worker de prueba no puede emitir notificaciones
-# NO hay services que apunten a la API de produccion
